@@ -1,0 +1,60 @@
+{
+  "name": "dsh-remove-chat",
+  "version": "1.0.0",
+  "description": "Lists archived DSH chats and deletes selected archived sessions with a backup.",
+  "author": "Andy Andmar",
+  "homepage": "https://github.com/andmar197264/dsh-remove-chat#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andmar197264/dsh-remove-chat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/andmar197264/dsh-remove-chat/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "archive",
+    "cleanup"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "locale/*.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

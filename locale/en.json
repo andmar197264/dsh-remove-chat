@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Remove Chat",
+    "description": "Shows archived chats and lets you delete selected archived sessions, or automatically delete them after a chosen number of days."
+  }
+}
